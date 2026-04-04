@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | BlogSphere</title>
+    <link rel="icon" type="image" href="Icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="fade-in">
+    <header></header>
+
+    <main class="blog-container">
+        <section style="text-align: center; margin-bottom: 5rem;">
+            <h1 style="font-size: 3.5rem; margin-bottom: 1.5rem;">Who We <span style="color: var(--primary);">Are</span></h1>
+            <p style="color: var(--text-muted); font-size: 1.2rem; max-width: 700px; margin: 0 auto;">We are a collective of writers, thinkers, and creators dedicated to sharing high-quality content that matters.</p>
+        </section>
+
+        <section style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 5rem;">
+            <div>
+                <h2 style="font-size: 2.2rem; margin-bottom: 1.5rem;">Our Mission</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">At BlogSphere, we believe that every story deserves to be told. Our mission is to provide a platform where knowledge is shared freely and inspiration is just a click away.</p>
+                <ul style="list-style: none;">
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 0.5rem;"></i> High quality, researched content</li>
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 0.5rem;"></i> Community driven insights</li>
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 0.5rem;"></i> Focus on Tech, Life, and Education</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-card); padding: 3rem; border-radius: var(--radius); border: 1px solid var(--border);">
+                <div style="font-size: 3rem; color: var(--primary); margin-bottom: 1.5rem;"><i class="fas fa-quote-left"></i></div>
+                <p style="font-size: 1.3rem; line-height: 1.6; font-style: italic;">"The best way to predict the future is to create it. We help you create yours by giving you the knowledge you need."</p>
+                <div style="margin-top: 1.5rem; font-weight: 600;">— The Founding Team</div>
+            </div>
+        </section>
+
+        <section style="text-align: center;">
+            <h2 style="margin-bottom: 3rem;">Why Choose BlogSphere?</h2>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-bottom: 4rem;">
+                <div style="background: var(--bg-card); padding: 2rem; border-radius: var(--radius); border: 1px solid var(--border);">
+                    <i class="fas fa-layer-group" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Varied Topics</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">From coding to cooking, we cover it all.</p>
+                </div>
+                <div style="background: var(--bg-card); padding: 2rem; border-radius: var(--radius); border: 1px solid var(--border);">
+                    <i class="fas fa-mobile-alt" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Fully Responsive</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Enjoy a seamless reading experience on any device.</p>
+                </div>
+                <div style="background: var(--bg-card); padding: 2rem; border-radius: var(--radius); border: 1px solid var(--border);">
+                    <i class="fas fa-feather" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Clean Interface</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Read without distractions in our minimalist reader.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer></footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/shared.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const { renderHeader, renderFooter } = BlogUI;
+            renderHeader('about');
+            renderFooter();
+        });
+    </script>
+</body>
+</html>

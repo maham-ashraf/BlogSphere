@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | BlogSphere</title>
+    <link rel="icon" type="image" href="Icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="fade-in">
+    <header></header>
+
+    <main class="admin-container">
+        <section class="admin-header">
+            <div>
+                <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Dashboard</h1>
+                <p style="color: var(--text-muted);">Manage your blogs, stories, and content.</p>
+            </div>
+            <button id="showFormBtn" class="btn btn-primary"><i class="fas fa-plus"></i> New Blog</button>
+        </section>
+
+        <!-- Dynamic Form for Adding/Editing -->
+        <div id="formSection" class="form-card" style="display: none;">
+            <h2 id="formTitle" style="margin-bottom: 1.5rem;">Create New Blog Post</h2>
+            <form id="blogForm">
+                <input type="hidden" id="postIdInput">
+                <div class="form-group">
+                    <label>Title</label>
+                    <input type="text" id="titleInput" required placeholder="Enter post title...">
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="categoryInput" required>
+                        <option value="Tech">Technology</option>
+                        <option value="Life">Lifestyle</option>
+                        <option value="Study">Education</option>
+                        <option value="Self-Improvement">Self-Improvement</option>
+                        <option value="Food">Food</option>
+                        <option value="Travel">Travel</option>
+                        <option value="Health">Health & Fitness</option>
+                        <option value="Finance">Finance</option>
+                        <option value="Business">Business</option>
+                        <option value="Culture">Culture</option>
+                        <option value="Entertainment">Entertainment</option>
+                        <option value="Sports">Sports</option>
+                        <option value="Music">Music</option>
+                        <option value="Nature">Nature</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Content</label>
+                    <textarea id="contentInput" required placeholder="Write your amazing story here..."></textarea>
+                </div>
+                <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+                    <button type="button" id="cancelBtn" class="btn btn-outline">Cancel</button>
+                    <button type="submit" id="submitBtn" class="btn btn-primary">Save Post</button>
+                </div>
+            </form>
+        </div>
+
+        <section class="admin-content">
+            <h2 style="margin-bottom: 2rem;">All Posts</h2>
+            <table class="admin-list">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="adminTableBody">
+                    <!-- Table rows added dynamically -->
+                </tbody>
+            </table>
+            <div id="adminNoResults" style="display: none; text-align: center; margin-top: 4rem;">
+                <p style="color: var(--text-muted);">No blogs found in the system. Add your first post to get started!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer></footer>
+
+    <!-- Toast Component -->
+    <div id="toast" style="position: fixed; bottom: 2rem; right: 2rem; background: var(--primary); color: white; padding: 1rem 2rem; border-radius: var(--radius); opacity: 0; transition: opacity 0.5s; z-index: 1000; pointer-events: none;">
+        Operation Successful!
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/shared.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

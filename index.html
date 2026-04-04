@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogSphere | Explore Inspiring Stories</title>
+    <link rel="icon" type="image" href="Icon.png">
+    <meta name="description" content="Welcome to BlogSphere, a premium platform for insightful blogs on Tech, Life, and Personal Growth.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="fade-in">
+
+    <!-- Animated Background -->
+    <div class="hero-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div id="particlesContainer"></div>
+    </div>
+
+    <header></header>
+
+    <main class="blog-container">
+        <section class="hero" style="text-align: center; margin-bottom: 4rem;">
+            <h2 style="font-size: 3.5rem; margin-bottom: 1rem;">Inspiring Thoughts. <br><span style="color: var(--primary);">Every Day.</span></h2>
+            <p style="color: var(--text-muted); font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Discover articles on lifestyle, technology, food, travel and deep learning crafted with care and a touch of brilliance.</p>
+        </section>
+
+        <section class="filters-container">
+            <div class="category-filter">
+                <div class="filter-chip active" data-category="All">All Topics</div>
+                <div class="filter-chip" data-category="Tech">Technology</div>
+                <div class="filter-chip" data-category="Life">Lifestyle</div>
+                <div class="filter-chip" data-category="Study">Education</div>
+                <div class="filter-chip" data-category="Self-Improvement">Self-Improvement</div>
+                <div class="filter-chip" data-category="Food">Food</div>
+                <div class="filter-chip" data-category="Travel">Travel</div>
+                <div class="filter-chip" data-category="Health">Health</div>
+                <div class="filter-chip" data-category="Finance">Finance</div>
+                <div class="filter-chip" data-category="Business">Business</div>
+                <div class="filter-chip" data-category="Culture">Culture</div>
+                <div class="filter-chip" data-category="Entertainment">Entertainment</div>
+                <div class="filter-chip" data-category="Sports">Sports</div>
+                <div class="filter-chip" data-category="Music">Music</div>
+                <div class="filter-chip" data-category="Nature">Nature</div>
+            </div>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search blogs by title or content...">
+            </div>
+        </section>
+
+        <h2 style="margin-bottom: 2rem;">Latest <span style="color: var(--primary);">Stories</span></h2>
+
+        <div id="blogGrid" class="blog-grid">
+            <!-- Blogs will be injected here -->
+        </div>
+
+        <div id="noResults" style="display: none; text-align: center; margin-top: 4rem;">
+            <i class="fas fa-search" style="font-size: 3rem; color: var(--text-muted); margin-bottom: 2rem;"></i>
+            <h3>No blogs found</h3>
+            <p style="color: var(--text-muted);">Try searching with different keywords or category.</p>
+        </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/shared.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
