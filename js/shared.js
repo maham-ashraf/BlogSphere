@@ -9,7 +9,13 @@ const BlogUI = (() => {
 
         header.innerHTML = `
             <div class="brand" onclick="window.location.href='index.html'">BlogSphere</div>
-            <nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-overlay" id="navOverlay"></div>
+            <nav id="mainNav">
                 <ul>
                     <li><a href="index.html" class="${activePage === 'home' ? 'active' : ''}">Home</a></li>
                     <li><a href="blogs.html" class="${activePage === 'blog' ? 'active' : ''}">Blog</a></li>
@@ -35,6 +41,42 @@ const BlogUI = (() => {
             localStorage.setItem('theme', theme);
             themeToggle.innerHTML = theme === 'light' ? '<i class="fas fa-moon"></i>' : '<i class="fas fa-sun"></i>';
         });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const nav = document.getElementById('mainNav');
+        const navOverlay = document.getElementById('navOverlay');
+
+        function toggleMobileMenu() {
+            mobileMenuBtn.classList.toggle('active');
+            nav.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            document.body.style.overflow = nav.classList.contains('active') ? 'hidden' : '';
+        }
+
+        function closeMobileMenu() {
+            mobileMenuBtn.classList.remove('active');
+            nav.classList.remove('active');
+            navOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        if (mobileMenuBtn && nav && navOverlay) {
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            navOverlay.addEventListener('click', closeMobileMenu);
+
+            // Close menu when clicking on nav links
+            nav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+
+            // Close menu on escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && nav.classList.contains('active')) {
+                    closeMobileMenu();
+                }
+            });
+        }
     };
 
     const renderFooter = () => {
